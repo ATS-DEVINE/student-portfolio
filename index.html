@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sunand Kumar Gupta - Software Engineer Portfolio. Full-stack developer specializing in web development, IoT, and embedded systems.">
+    <meta name="keywords" content="Sunand Kumar Gupta, Software Engineer, Web Developer, IoT, Full-Stack Developer, Portfolio">
+    <meta name="author" content="Sunand Kumar Gupta">
+    <meta property="og:title" content="Sunand Kumar Gupta - Software Engineer">
+    <meta property="og:description" content="Software Engineer specializing in web development, IoT, and embedded systems.">
+    <meta property="og:type" content="website">
+    <title>Sunand Kumar Gupta | Software Engineer</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen">
+        <div class="loader">
+            <div class="spinner"></div>
+            <h2>Loading...</h2>
+        </div>
+    </div>
+
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress">
+        <div class="progress-bar"></div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top" id="navbar">
+        <div class="container">
+            <a class="navbar-brand" href="#hero">
+                <span class="brand-text">SKG</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#hero">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#certifications">Certifications</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#achievements">Achievements</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+                <div class="theme-toggle ms-3">
+                    <button id="theme-btn" class="btn">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="hero-background">
+            <div class="gradient-blob blob-1"></div>
+            <div class="gradient-blob blob-2"></div>
+            <div class="gradient-blob blob-3"></div>
+            <div id="particles-js"></div>
+        </div>
+        
+        <div class="container">
+            <div class="hero-content">
+                <div class="row align-items-center min-vh-100">
+                    <div class="col-lg-6 hero-text" data-aos="fade-right" data-aos-duration="1000">
+                        <p class="hero-greeting">Hello, I'm</p>
+                        <h1 class="hero-name">Sunand Kumar Gupta</h1>
+                        <h2 class="hero-title">
+                            <span class="typed-text"></span>
+                            <span class="cursor">&nbsp;</span>
+                        </h2>
+                        <p class="hero-description">
+                            Results-driven Computer Science Engineer looking to leverage skills and experience in software development, IoT, embedded systems, and web development to create practical solutions using the latest technology. Experienced in execution, problem-solving, teamwork, and continuous learning, with a strong interest in building innovative and efficient software solutions.
+                        </p>
+                        <div class="hero-buttons">
+                            <a href="resume/resume.pdf" class="btn btn-primary btn-glow" download>
+                                <i class="fas fa-download me-2"></i>Download Resume
+                            </a>
+                            <a href="#contact" class="btn btn-outline-primary btn-glow">
+                                <i class="fas fa-envelope me-2"></i>Contact Me
+                            </a>
+                        </div>
+                        <div class="hero-social">
+                            <a href="mailto:sunandkumar2007@gmail.com" class="social-icon" title="Email">
+                                <i class="fas fa-envelope"></i>
+                            </a>
+                            <a href="tel:9157409882" class="social-icon" title="Phone">
+                                <i class="fas fa-phone"></i>
+                            </a>
+                            <a href="#" class="social-icon" title="LinkedIn">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                            <a href="#" class="social-icon" title="GitHub">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 hero-image" data-aos="fade-left" data-aos-duration="1000">
+                        <div class="profile-container">
+                            <div class="profile-image">
+                                <img src="images/profile-photo.jpg" alt="Sunand Kumar Gupta" class="img-fluid">
+                            </div>
+                            <div class="profile-border"></div>
+                            <div class="floating-icons">
+                                <i class="fab fa-python floating-icon icon-1"></i>
+                                <i class="fab fa-java floating-icon icon-2"></i>
+                                <i class="fab fa-js floating-icon icon-3"></i>
+                                <i class="fas fa-code floating-icon icon-4"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="scroll-down">
+            <a href="#about" class="scroll-link">
+                <span></span>
+                <span></span>
+                <span></span>
+            </a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section section-padding">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">About Me</h2>
+                <div class="section-divider"></div>
+            </div>
+            
+            <div class="about-content">
+                <div class="row">
+                    <div class="col-lg-5" data-aos="fade-right" data-aos-duration="1000">
+                        <div class="about-image">
+                            <img src="images/about-placeholder.jpg" alt="About Me" class="img-fluid">
+                            <div class="about-overlay">
+                                <div class="overlay-content">
+                                    <h3>Sunand Kumar Gupta</h3>
+                                    <p>Software Engineer</p>
+                                    <p><i class="fas fa-map-marker-alt me-2"></i>New Delhi, India</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-7" data-aos="fade-left" data-aos-duration="1000">
+                        <div class="about-text">
+                            <h3>Career Objective</h3>
+                            <p>
+                                Results-driven Computer Science Engineer looking to leverage skills and experience in software development, IoT, embedded systems, and web development to create practical solutions using the latest technology. Experienced in execution, problem-solving, teamwork, and continuous learning, with a strong interest in building innovative and efficient software solutions.
+                            </p>
+                            
+                            <div class="about-highlights">
+                                <div class="highlight-item">
+                                    <div class="highlight-icon">
+                                        <i class="fas fa-laptop-code"></i>
+                                    </div>
+                                    <div class="highlight-text">
+                                        <h4>Software Development</h4>
+                                        <p>Building efficient and scalable solutions</p>
+                                    </div>
+                                </div>
+                                <div class="highlight-item">
+                                    <div class="highlight-icon">
+                                        <i class="fas fa-microchip"></i>
+                                    </div>
+                                    <div class="highlight-text">
+                                        <h4>IoT & Embedded Systems</h4>
+                                        <p>Creating smart connected devices</p>
+                                    </div>
+                                </div>
+                                <div class="highlight-item">
+                                    <div class="highlight-icon">
+                                        <i class="fas fa-globe"></i>
+                                    </div>
+                                    <div class="highlight-text">
+                                        <h4>Web Development</h4>
+                                        <p>Full-stack web applications</p>
+                                    </div>
+                                </div>
+                                <div class="highlight-item">
+                                    <div class="highlight-icon">
+                                        <i class="fas fa-users"></i>
+                                    </div>
+                                    <div class="highlight-text">
+                                        <h4>Team Collaboration</h4>
+                                        <p>Effective teamwork and leadership</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="about-info">
+                                <div class="info-item">
+                                    <span><strong>Name:</strong></span>
+                                    <span>Sunand Kumar Gupta</span>
+                                </div>
+                                <div class="info-item">
+                                    <span><strong>Email:</strong></span>
+                                    <span>sunandkumar2007@gmail.com</span>
+                                </div>
+                                <div class="info-item">
+                                    <span><strong>Phone:</strong></span>
+                                    <span>+91 9157409882</span>
+                                </div>
+                                <div class="info-item">
+                                    <span><strong>Location:</strong></span>
+                                    <span>New Delhi, India</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section section-padding">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Skills</h2>
+                <div class="section-divider"></div>
+            </div>
+            
+            <div class="skills-content">
+                <div class="row">
+                    <!-- Programming Languages -->
+                    <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                        <div class="skill-category glass-card">
+                            <div class="category-header">
+                                <i class="fas fa-code category-icon"></i>
+                                <h3>Programming Languages</h3>
+                            </div>
+                            <div class="skill-items">
+                                <div class="skill-item">
+                                    <span class="skill-name">C</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-progress="85"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <span class="skill-name">C++</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-progress="80"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <span class="skill-name">Python</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-progress="75"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <span class="skill-name">Java</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-progress="70"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Web Development -->
+                    <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                        <div class="skill-category glass-card">
+                            <div class="category-header">
+                                <i class="fas fa-globe category-icon"></i>
+                                <h3>Web Development</h3>
+                            </div>
+                            <div class="skill-items">
+                                <div class="skill-item">
+                                    <span class="skill-name">HTML</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-progress="90"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <span class="skill-name">CSS</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-progress="85"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <span class="skill-name">JavaScript</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-progress="75"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <span class="skill-name">PHP</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-progress="70"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Database -->
+                    <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                        <div class="skill-category glass-card">
+                            <div class="category-header">
+                                <i class="fas fa-database category-icon"></i>
+                                <h3>Database</h3>
+                            </div>
+                            <div class="skill-items">
+                                <div class="skill-item">
+                                    <span class="skill-name">SQL</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-progress="80"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <span class="skill-name">MySQL</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-progress="80"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Core Concepts -->
+                    <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="400">
+                        <div class="skill-category glass-card">
+                            <div class="category-header">
+                                <i class="fas fa-brain category-icon"></i>
+                                <h3>Core Concepts</h3>
+                            </div>
+                            <div class="skill-tags">
+                                <span class="skill-tag">Data Structures & Algorithms</span>
+                                <span class="skill-tag">Object-Oriented Programming</span>
+                                <span class="skill-tag">DBMS</span>
+                                <span class="skill-tag">Full-Stack Development (Learning)</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Tools -->
+                    <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="500">
+                        <div class="skill-category glass-card">
+                            <div class="category-header">
+                                <i class="fas fa-tools category-icon"></i>
+                                <h3>Tools & Technologies</h3>
+                            </div>
+                            <div class="skill-tags">
+                                <span class="skill-tag">Git/GitHub</span>
+                                <span class="skill-tag">Google Colab</span>
+                                <span class="skill-tag">CAD</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Soft Skills -->
+                    <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="600">
+                        <div class="skill-category glass-card">
+                            <div class="category-header">
+                                <i class="fas fa-heart category-icon"></i>
+                                <h3>Soft Skills</h3>
+                            </div>
+                            <div class="skill-tags">
+                                <span class="skill-tag">Teamwork</span>
+                                <span class="skill-tag">Leadership</span>
+                                <span class="skill-tag">Problem-Solving</span>
+                                <span class="skill-tag">Communication</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education-section section-padding">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Education</h2>
+                <div class="section-divider"></div>
+            </div>
+            
+            <div class="education-timeline">
+                <div class="timeline-item" data-aos="fade-right">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <div class="timeline-date">2024 - 2028</div>
+                        <h3>Bachelor of Engineering - Computer Science Engineering</h3>
+                        <h4>Chandigarh University</h4>
+                        <p><i class="fas fa-map-marker-alt me-2"></i>Mohali, Punjab</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item" data-aos="fade-left">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <div class="timeline-date">2024</div>
+                        <h3>Class XII (CBSE)</h3>
+                        <h4>Kendriya Vidyalaya No.1 AFS</h4>
+                        <p><i class="fas fa-map-marker-alt me-2"></i>Jamnagar, Gujarat</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item" data-aos="fade-right">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <div class="timeline-date">2022</div>
+                        <h3>Class X (CBSE)</h3>
+                        <h4>Kendriya Vidyalaya No.1 AFS</h4>
+                        <p><i class="fas fa-map-marker-alt me-2"></i>Jamnagar, Gujarat</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience-section section-padding">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Experience</h2>
+                <div class="section-divider"></div>
+            </div>
+            
+            <div class="experience-timeline">
+                <div class="experience-item" data-aos="fade-up">
+                    <div class="experience-card glass-card">
+                        <div class="experience-header">
+                            <div class="experience-icon">
+                                <i class="fas fa-briefcase"></i>
+                            </div>
+                            <div class="experience-info">
+                                <h3>Web Development Intern</h3>
+                                <h4>SprintAssure</h4>
+                                <p class="experience-duration"><i class="far fa-calendar-alt me-2"></i>May 2026 - July 2026</p>
+                                <p class="experience-location"><i class="fas fa-map-marker-alt me-2"></i>Gurugram</p>
+                            </div>
+                        </div>
+                        <div class="experience-body">
+                            <ul>
+                                <li>Completed a 6-week internship in full-stack web development</li>
+                                <li>Built responsive web applications using HTML, CSS, JavaScript, Bootstrap, PHP, and MySQL</li>
+                                <li>Worked on database integration, testing, debugging, deployment, and Git/GitHub</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section section-padding">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Projects</h2>
+                <div class="section-divider"></div>
+            </div>
+            
+            <div class="projects-grid">
+                <div class="project-card glass-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="project-image">
+                        <img src="images/project1-placeholder.jpg" alt="Smart Irrigation System">
+                        <div class="project-overlay">
+                            <a href="#" class="btn btn-primary"><i class="fab fa-github me-2"></i>GitHub</a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Smart Irrigation System</h3>
+                        <p>Built an IoT-based smart irrigation system using Arduino and soil moisture sensors. Automated irrigation based on real-time sensor data using Embedded C/C++.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Arduino</span>
+                            <span class="tech-tag">IoT</span>
+                            <span class="tech-tag">Embedded C/C++</span>
+                            <span class="tech-tag">Sensors</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card glass-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="project-image">
+                        <img src="images/project2-placeholder.jpg" alt="Ultrasonic Distance Sensor">
+                        <div class="project-overlay">
+                            <a href="#" class="btn btn-primary"><i class="fab fa-github me-2"></i>GitHub</a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Ultrasonic Distance Sensor Project</h3>
+                        <p>Developed an Arduino-based distance measurement system using an ultrasonic sensor. Implemented real-time distance calculation and sensor interfacing.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Arduino</span>
+                            <span class="tech-tag">Ultrasonic Sensor</span>
+                            <span class="tech-tag">Embedded C</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card glass-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="project-image">
+                        <img src="images/project3-placeholder.jpg" alt="B2B E-Commerce Website">
+                        <div class="project-overlay">
+                            <a href="#" class="btn btn-primary"><i class="fab fa-github me-2"></i>GitHub</a>
+                            <a href="#" class="btn btn-outline-light"><i class="fas fa-external-link-alt me-2"></i>Live Demo</a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Full-Stack B2B E-Commerce Website</h3>
+                        <p>Developed a full-stack B2B wholesale e-commerce website. Implemented authentication, product management, shopping cart, and MySQL database integration using PHP, JavaScript, and REST APIs.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">PHP</span>
+                            <span class="tech-tag">MySQL</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">REST APIs</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="certifications-section section-padding">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Certifications</h2>
+                <div class="section-divider"></div>
+            </div>
+            
+            <div class="certifications-grid">
+                <div class="cert-card glass-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="cert-icon">
+                        <i class="fab fa-python"></i>
+                    </div>
+                    <h3>Python for Data Science, AI</h3>
+                    <p>Certification in Python programming for Data Science and Artificial Intelligence applications</p>
+                </div>
+                
+                <div class="cert-card glass-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="cert-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>Introduction to Machine Learning</h3>
+                    <p>Comprehensive introduction to Machine Learning concepts and algorithms</p>
+                </div>
+                
+                <div class="cert-card glass-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="cert-icon">
+                        <i class="fas fa-file-alt"></i>
+                    </div>
+                    <h3>Academic Paper Writing and IPR</h3>
+                    <p>Certification in Academic Paper Writing and Intellectual Property Rights</p>
+                </div>
+                
+                <div class="cert-card glass-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="cert-icon">
+                        <i class="fab fa-ethereum"></i>
+                    </div>
+                    <h3>Ethereum Blockchain</h3>
+                    <p>Certification in Ethereum Blockchain by INFOSYS|SPRINGBOARD</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements" class="achievements-section section-padding">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Achievements</h2>
+                <div class="section-divider"></div>
+            </div>
+            
+            <div class="achievements-grid">
+                <div class="achievement-card glass-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="achievement-icon">
+                        <i class="fas fa-medal"></i>
+                    </div>
+                    <h3>Gold Medalist</h3>
+                    <p>School-level Science Olympiad - SOF (Science Olympiad Foundation, affiliated to IIT Bombay)</p>
+                </div>
+                
+                <div class="achievement-card glass-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="achievement-icon">
+                        <i class="fas fa-basketball-ball"></i>
+                    </div>
+                    <h3>National-level Basketball Player</h3>
+                    <p>Two-time Gold Medal in Regional-level Basketball tournaments</p>
+                </div>
+                
+                <div class="achievement-card glass-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="achievement-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <h3>First Prize - CSI Chase the Code</h3>
+                    <p>Won First Prize in the CSI Chase the Code event for strong problem-solving skills</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section section-padding">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Contact Me</h2>
+                <div class="section-divider"></div>
+            </div>
+            
+            <div class="contact-content">
+                <div class="row">
+                    <div class="col-lg-4" data-aos="fade-right">
+                        <div class="contact-info">
+                            <div class="contact-item glass-card">
+                                <div class="contact-icon">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <div class="contact-details">
+                                    <h4>Name</h4>
+                                    <p>Sunand Kumar Gupta</p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-item glass-card">
+                                <div class="contact-icon">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div class="contact-details">
+                                    <h4>Email</h4>
+                                    <p>sunandkumar2007@gmail.com</p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-item glass-card">
+                                <div class="contact-icon">
+                                    <i class="fas fa-phone"></i>
+                                </div>
+                                <div class="contact-details">
+                                    <h4>Phone</h4>
+                                    <p>+91 9157409882</p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-item glass-card">
+                                <div class="contact-icon">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div class="contact-details">
+                                    <h4>Location</h4>
+                                    <p>New Delhi, India</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-8" data-aos="fade-left">
+                        <div class="contact-form-container glass-card">
+                            <form id="contactForm" action="contact.php" method="POST">
+                                <div class="form-group">
+                                    <label for="name">Name</label>
+                                    <input type="text" id="name" name="name" class="form-control" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="email">Email</label>
+                                    <input type="email" id="email" name="email" class="form-control" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="subject">Subject</label>
+                                    <input type="text" id="subject" name="subject" class="form-control" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="message">Message</label>
+                                    <textarea id="message" name="message" class="form-control" rows="5" required></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-primary btn-glow">
+                                    <i class="fas fa-paper-plane me-2"></i>Send Message
+                                </button>
+                            </form>
+                            <div id="formMessage"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>SKG</h3>
+                    <p>Software Engineer</p>
+                </div>
+                
+                <div class="footer-links">
+                    <a href="#hero">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                
+                <div class="footer-social">
+                    <a href="mailto:sunandkumar2007@gmail.com" class="social-link"><i class="fas fa-envelope"></i></a>
+                    <a href="tel:9157409882" class="social-link"><i class="fas fa-phone"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Sunand Kumar Gupta. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="btn btn-primary">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- AOS Animation JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <!-- Typed.js -->
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    
+    <!-- Particles.js -->
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>
